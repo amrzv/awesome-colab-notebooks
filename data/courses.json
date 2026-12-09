@@ -19,7 +19,7 @@
         ],
         "colab": "https://colab.research.google.com/drive/1vuQOB2Gd7OcfzH2y9djXm9OdZA_DcxYz",
         "update": 1735548188.97,
-        "stars": 1413
+        "stars": 1452
     },
     {
         "name": "Anthropic courses",
@@ -39,7 +39,7 @@
         ],
         "colab": "https://colab.research.google.com/github/anthropics/courses/blob/master/anthropic_api_fundamentals/01_getting_started.ipynb",
         "update": 1724351244.0,
-        "stars": 23109
+        "stars": 23670
     },
     {
         "name": "Anthropic's Prompt Engineering Interactive Tutorial",
@@ -60,10 +60,10 @@
         ],
         "colab": "https://colab.research.google.com/github/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/00_Tutorial_How-To.ipynb",
         "update": 1712075515.0,
-        "stars": 39428
+        "stars": 40363
     },
     {
-        "name": "Beyond LLMs",
+        "name": "Beyond-LLMs",
         "description": "Beyond LLMs, published by Packt",
         "authors": [
             {
@@ -116,7 +116,7 @@
         ],
         "colab": "https://colab.research.google.com/github/hukenovs/dsp-theory/blob/master/src/dsp_theory_1_signals.ipynb",
         "update": 1666089256.0,
-        "stars": 1250
+        "stars": 1251
     },
     {
         "name": "Deep Learning Course at the University of Amsterdam",
@@ -154,7 +154,7 @@
         ],
         "colab": "https://colab.research.google.com/github/phlippe/uvadlc_notebooks/blob/master/docs/tutorial_notebooks/tutorial2/Introduction_to_PyTorch.ipynb",
         "update": 1729193661.0,
-        "stars": 3208
+        "stars": 3212
     },
     {
         "name": "Deep Learning School course (ML + CV)",
@@ -177,7 +177,7 @@
         ],
         "colab": "https://colab.research.google.com/github/DeepLearningSchool/part_1_ml_cv/blob/main/week_01_ml_intro/Practice/part_1_data_analysis.ipynb",
         "update": 1772626039.0,
-        "stars": 196
+        "stars": 199
     },
     {
         "name": "Deep RL Course",
@@ -210,7 +210,7 @@
         ],
         "colab": "https://colab.research.google.com/github/huggingface/deep-rl-class/blob/main/notebooks/unit1/unit1.ipynb",
         "update": 1719265708.0,
-        "stars": 5096
+        "stars": 5115
     },
     {
         "name": "Deep Reinforcement Learning",
@@ -277,20 +277,21 @@
             "https://github.com/vizuaraai/deepseek-from-scratch",
             "https://www.amazon.com/Build-DeepSeek-Scratch-Abhijit-Dandekar/dp/163343432X",
             "https://www.manning.com/books/build-a-deepseek-model-from-scratch",
+            {
+                "url": "https://livebook.manning.com/book/build-a-deepseek-model-from-scratch",
+                "name": "docs"
+            },
             "https://www.youtube.com/playlist?list=PLPTV0NXA_ZSiOpKKlHCyOq9lnp-dLvlms",
             "https://www.reddit.com/r/LocalLLaMA/comments/1oqmder/coauthored_a_book_called_build_deepseek_from",
             {
                 "url": "https://dev.to/aairom/book-review-build-a-deepseek-model-from-scratch-5gk5",
                 "name": "blog"
             },
-            {
-                "url": "https://alain-airom.medium.com/book-review-build-a-deepseek-model-from-scratch-43de75b59a1f",
-                "name": "blog"
-            }
+            "https://devtalk.com/t/build-a-deepseek-model-from-scratch-manning/221495"
         ],
         "colab": "https://colab.research.google.com/github/vizuaraai/deepseek-from-scratch/blob/main/ch02/01_main-chapter-code/Chapter_2.ipynb",
         "update": 1755967480.0,
-        "stars": 174
+        "stars": 186
     },
     {
         "name": "GPU Computing with Python 3 and CUDA",
@@ -313,7 +314,42 @@
         ],
         "colab": "https://colab.research.google.com/github/PacktPublishing/GPU-Accelerated-Computing-with-Python-3-and-CUDA/blob/main/chapter_1/chapter_1_code.ipynb",
         "update": 1775907285.0,
-        "stars": 23
+        "stars": 24
+    },
+    {
+        "name": "GPU MODE",
+        "description": "Supplementary Material for Lectures",
+        "authors": [
+            {
+                "name": "Andreas Köpf",
+                "url": "http://www.roboteur.de"
+            }
+        ],
+        "links": [
+            "https://github.com/cuda-mode/lectures",
+            "https://www.youtube.com/@GPUMODE",
+            "https://www.amazon.com/dp/0323912311",
+            {
+                "url": "https://www.gpumode.com/lectures",
+                "name": "website"
+            },
+            "https://discord.gg/gpumode",
+            {
+                "url": "https://alphasignal.ai/repo/gpu-mode-s-free-100-episode-series-closes-the-gap-between-pytorch-and-real",
+                "name": "blog"
+            },
+            {
+                "url": "https://christianjmills.com/series/notes/cuda-mode-notes.html",
+                "name": "blog"
+            },
+            {
+                "url": "https://hysenlabs.com/projects/gpu-mode-lectures",
+                "name": "blog"
+            }
+        ],
+        "colab": "https://colab.research.google.com/drive/180uk6frvMBeT4tywhhYXmz3PJaCIA_uk",
+        "update": 1706043594.845,
+        "stars": 7247
     },
     {
         "name": "Generative AI for Beginners - A Course",
@@ -335,7 +371,7 @@
         ],
         "colab": "https://colab.research.google.com/github/microsoft/generative-ai-for-beginners/blob/main/06-text-generation-apps/notebook-azure-openai.ipynb",
         "update": 1708594932.0,
-        "stars": 560
+        "stars": 561
     },
     {
         "name": "Intro to TensorFlow for Deep Learning",
@@ -360,7 +396,7 @@
         ],
         "colab": "https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_intro_to_tensorflow_for_deep_learning/l02c01_celsius_to_fahrenheit.ipynb",
         "update": 1599619888.0,
-        "stars": 8275
+        "stars": 8282
     },
     {
         "name": "Introduction to Deep Learning course",
@@ -409,7 +445,7 @@
         ],
         "colab": "https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_intro_to_tensorflow_lite/tflite_c01_linear_regression.ipynb",
         "update": 1599619888.0,
-        "stars": 8275
+        "stars": 8282
     },
     {
         "name": "LLM Engineering Essentials course",
@@ -450,7 +486,7 @@
         ],
         "colab": "https://colab.research.google.com/github/Nebius-Academy/LLM-Engineering-Essentials/blob/main/topic1/1.1_intro_to_llm_apis.ipynb",
         "update": 1747913949.0,
-        "stars": 844
+        "stars": 845
     },
     {
         "name": "Machine Learning Simplified",
@@ -473,7 +509,7 @@
         ],
         "colab": "https://colab.research.google.com/github/5x12/themlsbook/blob/master/chapter2/knn.ipynb",
         "update": 1724960156.0,
-        "stars": 437
+        "stars": 436
     },
     {
         "name": "Machine learning course",
@@ -530,7 +566,7 @@
         ],
         "colab": "https://colab.research.google.com/github/Atcold/NYU-DLSP20/blob/master/00-logic_neuron_programming.ipynb",
         "update": 1572414730.0,
-        "stars": 6815
+        "stars": 6823
     },
     {
         "name": "Practical RL",
@@ -595,7 +631,7 @@
         ],
         "colab": "https://colab.research.google.com/github/yandexdataschool/Practical_RL/blob/master/week01_intro/deep_crossentropy_method.ipynb",
         "update": 1772712395.0,
-        "stars": 6616
+        "stars": 6630
     },
     {
         "name": "Python for Algorithmic Trading Cookbook",
@@ -625,7 +661,7 @@
         ],
         "colab": "https://colab.research.google.com/github/PacktPublishing/Python-for-Algorithmic-Trading-Cookbook-Second-Edition/blob/main/02.%20Analyze%20and%20Transforming%20Financial%20Market%20Data%20with%20pandas/executed_test.ipynb",
         "update": 1779490382.0,
-        "stars": 62
+        "stars": 72
     },
     {
         "name": "The Autodiff Cookbook",
@@ -658,7 +694,7 @@
         ],
         "colab": "https://colab.research.google.com/github/google/jax/blob/main/docs/notebooks/autodiff_cookbook.ipynb",
         "update": 1787684258.0,
-        "stars": 36630
+        "stars": 36745
     },
     {
         "name": "Time Series with PyTorch",
@@ -678,7 +714,7 @@
         ],
         "colab": "https://colab.research.google.com/github/PacktPublishing/Time-Series-with-PyTorch/blob/main/Chapter_11/simple_gfm_example_nf.ipynb",
         "update": 1778232192.0,
-        "stars": 35
+        "stars": 36
     },
     {
         "name": "Udacity Deep Learning class with TensorFlow",
@@ -698,7 +734,7 @@
         ],
         "colab": "https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_deep_learning/1_notmnist.ipynb",
         "update": 1768389971.0,
-        "stars": 8275
+        "stars": 8282
     },
     {
         "name": "Understanding Language Models",
@@ -776,8 +812,8 @@
             "https://www.youtube.com/playlist?list=PLVlY_7IJCMJeRfZ68eVfEcu-UcN9BbwiX"
         ],
         "colab": "https://colab.research.google.com/github/Yorko/mlcourse.ai/blob/main/jupyter_english/topic01_pandas_data_analysis/topic1_pandas_data_analysis.ipynb",
-        "update": 1769257629.0,
-        "stars": 10805
+        "update": 1796552902.0,
+        "stars": 10827
     },
     {
         "name": "npNLG",
@@ -799,7 +835,7 @@
         "colab": "https://colab.research.google.com/github/michael-franke/npNLG/blob/main/neural_pragmatic_nlg/01-prob-prag/01b-RSA-vanilla.ipynb",
         "update": 1668009979.0,
         "stars": 7,
-        "citations": 1027
+        "citations": 1220
     },
     {
         "name": "Курс \"Машинное обучение\" на ФКН ВШЭ",
@@ -821,6 +857,6 @@
         ],
         "colab": "https://colab.research.google.com/github/esokolov/ml-course-hse/blob/master/2025-fall/seminars/sem01-pandas.ipynb",
         "update": 1757827244.0,
-        "stars": 4017
+        "stars": 4057
     }
 ]

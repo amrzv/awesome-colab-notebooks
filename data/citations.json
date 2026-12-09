@@ -1,555 +1,563 @@
 {
     "3D Ken Burns": [
         "https://doi.org/10.1145/3355089.3356528",
-        232
+        241
     ],
     "3D Photo Inpainting": [
         "https://doi.org/10.1109/CVPR42600.2020.00805",
-        342
+        293
     ],
     "ALBERT": [
         "https://doi.org/10.48550/arXiv.1909.11942",
-        984
+        7931
     ],
     "AST": [
         "https://doi.org/10.21437/Interspeech.2021-698",
-        1416
+        1322
     ],
     "AWQ": [
         "https://doi.org/10.1145/3714983.3714987",
-        1602
+        2166
     ],
     "AlphaFold": [
         "https://doi.org/10.1038/s41586-021-03819-2",
-        46199
+        47374
     ],
     "AlphaTensor": [
         "https://doi.org/10.1038/s41586-022-05172-4",
-        722
+        789
     ],
     "Altair": [
         "https://doi.org/10.21105/joss.01057",
-        242
+        272
     ],
     "AmoebaNet": [
         "https://doi.org/10.1609/aaai.v33i01.33014780",
-        3398
+        1832
     ],
     "Amphion": [
         "https://doi.org/10.1109/SLT61566.2024.10832255",
-        72
+        75
     ],
     "AnimeGANv2": [
         "https://doi.org/10.1007/978-981-15-5577-0_18",
-        107
+        116
     ],
     "AnimeGANv3": [
-        "http://doi.org/10.1587/transinf.2023EDP7061",
-        5
+        "https://doi.org/10.1587/transinf.2023EDP7061",
+        7
     ],
     "Anycost GAN": [
         "https://doi.org/10.1109/CVPR46437.2021.01474",
-        99
+        101
     ],
     "Audio-driven Talking Face Video Generation with Learning-based Personalized Head Pose": [
         "https://doi.org/10.1109/TMM.2022.3207606",
-        19
+        21
     ],
     "AudioLM": [
         "https://doi.org/10.1109/TASLP.2023.3288409",
-        1000
+        1099
     ],
     "AvatarCLIP": [
         "https://doi.org/10.1145/3528223.3530094",
-        233
+        336
     ],
     "BEIR": [
         "https://doi.org/10.1145/3626772.3657862",
-        27
+        37
     ],
     "BEiT": [
         "https://doi.org/10.48550/arXiv.2106.08254",
-        928
+        4050
     ],
     "Background Matting V2": [
         "https://doi.org/10.1109/CVPR46437.2021.00865",
-        306
+        321
     ],
     "BasicVSR++": [
         "https://doi.org/10.1109/CVPR52688.2022.00588",
-        652
+        714
     ],
     "BertViz": [
         "https://doi.org/10.18653/v1/P19-3007",
-        713
+        792
     ],
     "BiRefNet": [
         "https://doi.org/10.26599/AIR.2024.9150038",
-        156
+        193
     ],
     "BiT": [
         "https://doi.org/10.1007/978-3-030-58558-7_29",
-        1397
+        1433
     ],
     "Bringing Old Photo Back to Life": [
         "https://doi.org/10.1109/CVPR42600.2020.00282",
-        257
+        254
     ],
     "ByteTrack": [
         "https://doi.org/10.1007/978-3-031-20047-2_1",
-        2548
+        3110
     ],
     "CAPE": [
         "https://doi.org/10.1109/CVPR42600.2020.00650",
-        419
+        431
     ],
     "CSBDeep": [
         "https://doi.org/10.1038/s41592-018-0216-7",
-        1231
+        1263
     ],
     "CartoonGAN": [
         "https://doi.org/10.1109/CVPR.2018.00986",
-        438
+        463
     ],
     "Classify text with BERT": [
         "https://doi.org/10.18653/v1/N19-1423",
-        118931
+        125750
     ],
     "Cleanlab": [
         "https://doi.org/10.1613/jair.1.12125",
-        1011
+        958
     ],
     "CodeTalker": [
         "https://doi.org/10.1109/CVPR52729.2023.01229",
-        255
+        305
     ],
     "Composable-Diffusion": [
         "https://doi.org/10.1007/978-3-031-19790-1_26",
-        273
+        374
     ],
     "Contextualized Topic Models": [
         "https://doi.org/10.18653/v1/2021.eacl-main.143",
-        217
+        200
     ],
     "ConvNeXt": [
         "https://doi.org/10.1109/CVPR52688.2022.01167",
-        8947
+        10216
     ],
     "CycleGAN": [
         "https://doi.org/10.1109/ICCV.2017.244",
-        22083
+        24609
     ],
     "DETR": [
         "https://doi.org/10.1007/978-3-030-58452-8_13",
-        19322
+        19730
     ],
     "Deep Image Prior": [
         "https://doi.org/10.1007/s11263-020-01303-4",
-        3862
+        4106
     ],
     "Deep Q Learning": [
         "https://doi.org/10.1038/nature14236",
-        32615
+        34360
     ],
     "Deep text recognition benchmark": [
         "https://doi.org/10.1109/ICCV.2019.00481",
-        598
+        666
     ],
     "DeepLabCut": [
         "https://doi.org/10.1038/s41593-018-0209-y",
-        5677
+        5847
     ],
     "Detic": [
         "https://doi.org/10.1007/978-3-031-20077-9_21",
-        892
+        660
     ],
     "DifFace": [
         "https://doi.org/10.1109/TPAMI.2024.3432651",
-        158
+        179
+    ],
+    "Diff2Lip": [
+        "https://doi.org/10.1109/WACV57701.2024.00521",
+        77
     ],
     "DiffSynth": [
         "https://doi.org/10.24963/ijcai.2024/846",
-        3
+        10
+    ],
+    "DiffusionCLIP": [
+        "https://doi.org/10.1109/CVPR52688.2022.00246",
+        954
     ],
     "Dream Fields": [
         "https://doi.org/10.1109/CVPR52688.2022.00094",
-        672
+        686
     ],
     "DualStyleGAN": [
         "https://doi.org/10.1109/CVPR52688.2022.00754",
-        148
+        154
     ],
     "E2FGVI": [
         "https://doi.org/10.1109/CVPR52688.2022.01704",
-        219
+        245
     ],
     "EAT": [
         "https://doi.org/10.1109/ICCV51070.2023.02069",
-        123
+        134
     ],
     "ECON": [
         "https://doi.org/10.1109/CVPR52729.2023.00057",
-        276
+        292
     ],
     "EPro-PnP": [
         "https://doi.org/10.1109/TPAMI.2024.3354997",
-        219
+        235
     ],
     "ESM": [
         "https://doi.org/10.1101/2022.07.20.500902",
-        546
+        6428
     ],
     "Ecco": [
         "https://doi.org/10.18653/v1/2021.acl-demo.30",
-        71
+        74
     ],
     "EfficientDet": [
         "https://doi.org/10.1109/CVPR42600.2020.01079",
-        8631
+        10440
     ],
     "FELIX": [
         "https://doi.org/10.1007/978-3-031-70359-1_14",
-        14
+        17
     ],
     "FGVC": [
         "https://doi.org/10.1007/978-3-030-58610-2_42",
-        208
+        175
     ],
     "FILM": [
         "https://doi.org/10.1007/978-3-031-20071-7_15",
-        254
+        199
     ],
     "FSGAN": [
         "https://doi.org/10.1109/ICCV.2019.00728",
-        730
+        752
     ],
     "FastChat": [
         "https://doi.org/10.48550/ARXIV.2306.05685",
-        474
+        5326
     ],
     "FateZero": [
         "https://doi.org/10.1109/ICCV51070.2023.01460",
-        554
+        614
     ],
     "Fine-tuning a BERT": [
         "https://doi.org/10.18653/v1/N19-1423",
-        118931
+        125750
     ],
     "FollowYourPose": [
         "https://doi.org/10.1609/aaai.v38i5.28206",
-        115
+        223
     ],
     "FreeInit": [
         "https://doi.org/10.1007/978-3-031-72646-0_22",
-        30
+        72
     ],
     "GFPGAN": [
         "https://doi.org/10.1109/CVPR46437.2021.00905",
-        647
+        702
     ],
     "GLIP": [
         "https://doi.org/10.1109/CVPR52688.2022.01069",
-        1709
+        1900
     ],
     "GP-UNIT": [
         "https://doi.org/10.1109/CVPR52688.2022.01779",
-        54
+        58
     ],
     "Gaussian Splatting": [
         "https://doi.org/10.1145/3592433",
-        9670
+        11558
     ],
     "Gemma": [
         "https://doi.org/10.48550/arxiv.2403.08295",
-        1174
+        3146
     ],
     "Geometry-Free View Synthesis": [
         "https://doi.org/10.1109/ICCV48922.2021.01409",
-        116
+        124
     ],
     "GraphCast": [
         "https://doi.org/10.1126/science.adi2336",
-        1758
+        2510
     ],
     "HMR": [
         "https://doi.org/10.1109/CVPR.2018.00744",
-        2107
+        1973
     ],
     "HiDT": [
         "https://doi.org/10.1109/CVPR42600.2020.00751",
-        75
+        74
     ],
     "HiGAN": [
         "https://doi.org/10.1007/s11263-020-01429-5",
-        216
+        218
     ],
     "HybrIK": [
         "https://doi.org/10.1109/CVPR46437.2021.00339",
-        522
+        552
     ],
     "HyperStyle": [
         "https://doi.org/10.1109/CVPR52688.2022.01796",
-        336
+        341
     ],
     "ICON": [
         "https://doi.org/10.1109/CVPR52688.2022.01294",
-        438
+        454
     ],
     "IDE-3D": [
         "https://doi.org/10.1145/3550454.3555506",
-        114
+        142
     ],
     "IDInvert": [
         "https://doi.org/10.1007/978-3-030-58520-4_35",
-        695
+        560
     ],
     "Image Super-Resolution via Iterative Refinementv": [
         "https://doi.org/10.1109/TPAMI.2022.3204461",
-        2598
+        2794
     ],
     "Image segmentation": [
-        "http://doi.org/10.1007/978-3-319-24574-4_28",
-        99413
+        "https://doi.org/10.1007/978-3-319-24574-4_28",
+        103678
     ],
     "Instance-aware Image Colorization": [
         "https://doi.org/10.1109/CVPR42600.2020.00799",
-        245
+        253
     ],
     "Instant-NGP": [
         "https://doi.org/10.1145/3528223.3530127",
-        6111
+        6642
     ],
     "InterFaceGAN": [
         "https://doi.org/10.1109/CVPR42600.2020.00926",
-        1260
+        1288
     ],
     "Ithaca": [
         "https://doi.org/10.1038/s41586-022-04448-z",
-        197
+        268
     ],
     "JAX MD": [
         "https://doi.org/10.1021/jacs.5c09558",
-        98
+        131
     ],
     "JoJoGAN": [
         "https://doi.org/10.1007/978-3-031-19787-1_8",
-        86
+        80
     ],
     "Kornia": [
         "https://doi.org/10.1109/WACV45572.2020.9093363",
-        460
+        482
     ],
     "LDM": [
         "https://doi.org/10.1109/CVPR52688.2022.01042",
-        26571
+        29129
     ],
     "LIDA": [
         "https://doi.org/10.18653/v1/2023.acl-demo.11",
-        108
+        178
     ],
     "LIT": [
         "https://doi.org/10.18653/v1/2020.emnlp-demos.15",
-        226
+        197
     ],
     "LLaMA Factory": [
         "https://doi.org/10.18653/v1/2024.acl-demos.38",
-        359
+        1302
     ],
     "LM Evaluation Harness": [
         "https://doi.org/10.5281/zenodo.10256836",
-        216
+        497
     ],
     "LaMa": [
         "https://doi.org/10.1109/WACV51458.2022.00323",
-        1407
+        1285
     ],
     "LaSAFT": [
         "https://doi.org/10.1109/ICASSP39728.2021.9413896",
-        40
+        41
     ],
     "Learning to Paint": [
         "https://doi.org/10.1109/ICCV.2019.00880",
-        184
+        194
     ],
     "Lifespan Age Transformation Synthesis": [
         "https://doi.org/10.1007/978-3-030-58539-6_44",
-        137
+        141
     ],
     "Live Speech Portraits": [
         "https://doi.org/10.1145/3478513.3480484",
-        166
+        189
     ],
     "MMOCR": [
         "https://doi.org/10.1145/3474085.3478328",
-        92
+        109
     ],
     "MMRotate": [
         "https://doi.org/10.1145/3503161.3548541",
-        460
+        520
     ],
     "MSG-Net": [
         "https://doi.org/10.1007/978-3-030-11018-5_32",
-        306
+        290
     ],
     "MTTR": [
         "https://doi.org/10.1109/CVPR52688.2022.00493",
-        235
+        250
     ],
     "MakeItTalk": [
         "https://doi.org/10.1145/3414685.3417774",
-        316
+        431
     ],
     "Margin-MSE": [
         "https://doi.org/10.1145/3404835.3462963",
-        447
+        507
     ],
     "Mask2Former": [
         "https://doi.org/10.1109/CVPR52688.2022.00135",
-        4266
+        4984
     ],
     "MnasNet": [
         "https://doi.org/10.1109/CVPR.2019.00293",
-        3473
+        3594
     ],
     "MoCo": [
         "https://doi.org/10.1109/CVPR42600.2020.00975",
-        15450
+        14214
     ],
     "MobileNet": [
         "https://doi.org/10.48550/arXiv.1704.04861",
-        9901
+        28551
     ],
     "Motion Representations for Articulated Animation": [
         "https://doi.org/10.1109/CVPR46437.2021.01344",
-        381
+        406
     ],
     "Motion Supervised co-part Segmentation": [
         "https://doi.org/10.1109/ICPR48806.2021.9412520",
-        39
+        38
     ],
     "MuJoCo": [
         "https://doi.org/10.1109/IROS.2012.6386109",
-        7588
+        8414
     ],
     "NAFNet": [
         "https://doi.org/10.1007/978-3-031-20071-7_2",
-        1215
+        1708
     ],
     "NeRViS": [
         "https://doi.org/10.1109/ICCV48922.2021.00230",
-        59
+        71
     ],
     "NeX": [
         "https://doi.org/10.1109/CVPR46437.2021.00843",
-        356
+        360
     ],
     "Nerfies": [
         "https://doi.org/10.1109/ICCV48922.2021.00581",
-        1510
+        1607
     ],
     "NeuSpell": [
         "https://doi.org/10.18653/v1/2020.emnlp-demos.21",
-        76
+        71
     ],
     "Neural Style Transfer": [
         "https://doi.org/10.1167/16.12.326",
-        3098
+        3356
     ],
     "Noisy Student Training": [
         "https://doi.org/10.1109/CVPR42600.2020.01070",
-        2818
+        2574
     ],
     "OWL-ViT": [
         "https://doi.org/10.1007/978-3-031-20080-9_42",
-        440
+        487
     ],
     "Omnivore": [
         "https://doi.org/10.1109/CVPR52688.2022.01563",
-        319
+        345
     ],
     "Once-for-All": [
         "https://doi.org/10.48550/arXiv.1908.09791",
-        98
+        1689
     ],
     "Open-Unmix": [
         "https://doi.org/10.21105/joss.01667",
-        312
+        339
     ],
     "PIFu": [
         "https://doi.org/10.1109/ICCV.2019.00239",
-        1439
+        1464
     ],
     "PIFuHD": [
         "https://doi.org/10.1109/CVPR42600.2020.00016",
-        876
+        819
     ],
     "PTI": [
         "https://doi.org/10.1145/3544777",
-        629
+        645
     ],
     "Panini-Net": [
         "https://doi.org/10.1609/aaai.v36i3.20159",
-        21
+        22
     ],
     "Parallel WaveGAN": [
         "https://doi.org/10.1109/ICASSP40776.2020.9053795",
-        1020
+        1084
     ],
     "Pix2Pix": [
         "https://doi.org/10.1109/CVPR.2017.632",
-        22818
+        24258
     ],
     "Pixel2Style2Pixel": [
         "https://doi.org/10.1109/CVPR46437.2021.00232",
-        1288
+        1315
     ],
     "PoolFormer": [
         "https://doi.org/10.1109/CVPR52688.2022.01055",
-        1399
+        1504
     ],
     "PyMAF-X": [
         "https://doi.org/10.1109/TPAMI.2023.3271691",
-        216
+        236
     ],
     "PyTerrier": [
         "https://doi.org/10.1145/3459637.3482013",
-        139
+        152
     ],
     "PyTorchVideo": [
         "https://doi.org/10.1145/3474085.3478329",
-        76
+        84
     ],
     "RF-DETR": [
         "https://doi.org/10.1038/s41598-025-33423-7",
-        2
+        4
     ],
     "RITM": [
         "https://doi.org/10.1109/ICIP46576.2022.9897365",
-        295
+        319
     ],
     "ROMP": [
         "https://doi.org/10.1109/ICCV48922.2021.01099",
-        350
+        363
     ],
     "RVM": [
         "https://doi.org/10.1109/WACV51458.2022.00319",
-        218
+        205
     ],
     "ReMoDiffuse": [
         "https://doi.org/10.1109/ICCV51070.2023.00040",
-        341
+        393
     ],
     "ReStyle": [
         "https://doi.org/10.1109/ICCV48922.2021.00664",
-        382
+        391
     ],
     "Real-ESRGAN": [
         "https://doi.org/10.1109/ICCVW54120.2021.00217",
-        2036
+        2261
     ],
     "RealBasicVSR": [
         "https://doi.org/10.1109/CVPR52688.2022.00587",
-        172
+        188
     ],
     "Rethinking Style Transfer: From Pixels to Parameterized Brushstrokes": [
         "https://doi.org/10.1109/CVPR46437.2021.01202",
@@ -557,23 +565,27 @@
     ],
     "Rewriting a Deep Generative Model": [
         "https://doi.org/10.1007/978-3-030-58452-8_21",
-        162
+        104
+    ],
+    "SAA+": [
+        "https://doi.org/10.1109/TCYB.2025.3536165",
+        128
     ],
     "SAHI": [
         "https://doi.org/10.1109/ICIP46576.2022.9897990",
-        506
+        763
     ],
     "SAM": [
         "https://doi.org/10.1145/3450626.3459805",
-        176
+        177
     ],
     "SCALE": [
         "https://doi.org/10.1109/CVPR46437.2021.01582",
-        105
+        106
     ],
     "SHAP": [
         "https://doi.org/10.1038/s42256-019-0138-9",
-        9448
+        12391
     ],
     "SLiMe": [
         "https://doi.org/10.48550/arXiv.2309.03179",
@@ -581,71 +593,71 @@
     ],
     "SPIN": [
         "https://doi.org/10.1109/ICCV.2019.00234",
-        1182
+        1273
     ],
     "SPLADE": [
         "https://doi.org/10.1145/3477495.3531833",
-        104
+        111
     ],
     "SSGAN": [
         "https://doi.org/10.1109/CVPR.2019.01243",
-        334
+        331
     ],
     "SVG VAE": [
         "https://doi.org/10.1109/ICCV.2019.00802",
-        163
+        174
     ],
     "SadTalker": [
         "https://doi.org/10.1109/CVPR52729.2023.00836",
-        505
+        579
     ],
     "SamGeo": [
         "https://doi.org/10.21105/joss.05663",
-        86
+        121
     ],
     "Scenic": [
         "https://doi.org/10.1109/CVPR52688.2022.02070",
-        78
+        79
     ],
     "Score Jacobian Chaining": [
         "https://doi.org/10.1109/CVPR52729.2023.01214",
-        703
+        715
     ],
     "SeFa": [
         "https://doi.org/10.1109/CVPR46437.2021.00158",
-        656
+        675
     ],
     "Semantic Segmentation": [
         "https://doi.org/10.1007/s11263-018-1140-0",
-        2419
+        2552
     ],
     "SimSwap": [
         "https://doi.org/10.1145/3394171.3413630",
-        497
+        541
     ],
     "Skillful Precipitation Nowcasting Using Deep Generative Models of Radar": [
         "https://doi.org/10.1038/s41586-021-03854-z",
-        1064
+        1236
     ],
     "SkyAR": [
         "https://doi.org/10.1109/TIP.2022.3192717",
-        16
+        24
     ],
     "Spark NLP": [
         "https://doi.org/10.1016/j.simpa.2021.100058",
-        77
+        73
     ],
     "StarDist": [
         "https://doi.org/10.1007/978-3-030-00934-2_30",
-        1666
+        2090
     ],
     "StylEx": [
         "https://doi.org/10.1109/ICCV48922.2021.00073",
-        185
+        191
     ],
     "StyleCLIP": [
         "https://doi.org/10.1109/ICCV48922.2021.00209",
-        1479
+        1536
     ],
     "StyleCariGAN": [
         "https://doi.org/10.1145/3450626.3459860",
@@ -653,47 +665,51 @@
     ],
     "StyleGAN 2": [
         "https://doi.org/10.1109/CVPR42600.2020.00813",
-        7133
+        6748
     ],
     "StyleGAN-Human": [
         "https://doi.org/10.1007/978-3-031-19787-1_1",
-        119
+        145
     ],
     "StyleGAN-NADA": [
         "https://doi.org/10.1145/3528223.3530164",
-        523
+        688
     ],
     "StyleSDF": [
         "https://doi.org/10.1109/CVPR52688.2022.01314",
-        400
+        408
     ],
     "Stylized Neural Painting": [
         "https://doi.org/10.1109/CVPR46437.2021.01543",
-        114
+        119
     ],
     "SuperGradients": [
         "https://doi.org/10.5281/zenodo.7789328",
-        15
+        40
     ],
     "Swin2SR": [
         "https://doi.org/10.1007/978-3-031-25063-7_42",
-        161
+        201
     ],
     "SwinIR": [
         "https://doi.org/10.1109/ICCVW54120.2021.00210",
-        4966
+        5525
     ],
     "T2M-GPT": [
         "https://doi.org/10.1109/CVPR52729.2023.01415",
-        728
+        843
     ],
     "TF-DF": [
         "https://doi.org/10.1145/3580305.3599933",
-        23
+        31
+    ],
+    "TFX": [
+        "https://doi.org/10.1145/3097983.3098021",
+        524
     ],
     "TPOT": [
         "https://doi.org/10.1007/978-3-030-05318-5_8",
-        717
+        762
     ],
     "Talk-to-Edit": [
         "https://doi.org/10.1109/TPAMI.2023.3347299",
@@ -701,11 +717,11 @@
     ],
     "Taming Transformers for High-Resolution Image Synthesis": [
         "https://doi.org/10.1109/CVPR46437.2021.01268",
-        4500
+        4873
     ],
     "TediGAN": [
         "https://doi.org/10.1109/CVPR46437.2021.00229",
-        469
+        487
     ],
     "TensorFlow Graphics": [
         "https://doi.org/10.1145/3450508.3464595",
@@ -713,79 +729,79 @@
     ],
     "Text2Human": [
         "https://doi.org/10.1145/3528223.3530104",
-        145
+        176
     ],
     "Text2Video-Zero": [
         "https://doi.org/10.1109/ICCV51070.2023.01462",
-        864
+        919
     ],
     "Thin-Plate Spline Motion Model": [
         "https://doi.org/10.1109/CVPR52688.2022.00364",
-        306
+        333
     ],
     "Thorsten-Voice": [
         "https://doi.org/10.5281/zenodo.5525342",
-        7
+        9
     ],
     "TorchGeo": [
         "https://doi.org/10.1145/3707459",
-        11
+        55
     ],
     "Tune-A-Video": [
         "https://doi.org/10.1109/ICCV51070.2023.00701",
-        1190
+        1276
     ],
     "UniFormerV2": [
         "https://doi.org/10.1109/ICCV51070.2023.00157",
-        105
+        125
     ],
     "VIBE": [
         "https://doi.org/10.1109/CVPR42600.2020.00530",
-        1174
+        1241
     ],
     "VQ-Diffusion": [
         "https://doi.org/10.1109/CVPR52688.2022.01043",
-        1098
+        1163
     ],
     "VRT": [
         "https://doi.org/10.1109/TIP.2024.3372454",
-        425
+        461
     ],
     "VToonify": [
         "https://doi.org/10.1145/3550454.3555437",
-        77
+        91
     ],
     "VideoReTalking": [
         "https://doi.org/10.1145/3550469.3555399",
-        178
+        198
     ],
     "Wav2Lip": [
         "https://doi.org/10.1145/3394171.3413532",
-        1226
+        1358
     ],
     "XGBoost": [
         "https://doi.org/10.1145/2939672.2939785",
-        58597
+        67201
     ],
     "YOLOv8": [
         "https://doi.org/10.5281/zenodo.7347926",
-        369
+        3581
     ],
     "clip2latent": [
         "https://doi.org/10.48550/arxiv.2210.02347",
-        26
+        27
     ],
     "deep-significance": [
         "https://doi.org/10.18653/v1/p19-1266",
-        182
+        203
     ],
     "dm_control": [
         "https://doi.org/10.1016/j.simpa.2020.100022",
-        531
+        334
     ],
     "encoder4editing": [
         "https://doi.org/10.1145/3450626.3459838",
-        707
+        742
     ],
     "fastai": [
         "https://doi.org/10.21105/joss.04097",
@@ -793,14 +809,18 @@
     ],
     "npNLG": [
         "https://doi.org/10.1126/science.1218633",
-        975
+        1027
+    ],
+    "perseus": [
+        "https://doi.org/10.1145/3773078.3841295",
+        0
     ],
     "py-irt": [
         "https://doi.org/10.18653/v1/2021.acl-long.346",
-        138
+        178
     ],
     "trlX": [
         "https://doi.org/10.18653/v1/2023.emnlp-main.530",
-        58
+        59
     ]
 }

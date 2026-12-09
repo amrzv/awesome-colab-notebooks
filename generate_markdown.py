@@ -3,18 +3,18 @@ from collections import Counter, defaultdict
 from datetime import datetime
 from json import load
 from pathlib import Path
-from urllib.parse import urlparse
-from urllib.request import urlopen
-from cv2 import IMREAD_GRAYSCALE, THRESH_BINARY, imdecode, threshold
+from urllib.parse import unquote, urlparse
 from matplotlib import font_manager
-from numpy import any, asarray, mean, median
+from numpy import asarray, mean, median
+from PIL import Image
 from pypistats import overall, recent
 from tqdm import tqdm
-from google.cloud import bigquery
 from wordcloud import WordCloud
 from pipeline_io import atomic_write_text
+from data.link_rules import canonical_doi_url, is_googleblog_url, is_huggingface_url, is_readthedocs_url, normalize_project_links
 
 BADGES = {image.stem for image in Path("images").glob("*.svg")}
+CONFERENCE_IN_URL = re.compile(r"(?<![a-z])(?:icml|iclr)(?![a-z])", re.IGNORECASE | re.ASCII)
 TOP_K = 20
 Y = 2
 
@@ -41,8 +41,11 @@ def colab_url(url: str) -> str:
 
 
 def doi_url(url: str) -> str:
-    doi = url.split("org/")[1]
-    return f"[![](https://api.juleskreuer.eu/citation-badge.php?doi={doi})]({url})"
+    canonical = canonical_doi_url(url)
+    if not canonical:
+        return f"<{url}>"
+    doi = canonical.removeprefix("https://doi.org/")
+    return f"[![](https://api.juleskreuer.eu/citation-badge.php?doi={doi})]({canonical})"
 
 
 def git_url(url: str) -> str:
@@ -55,6 +58,14 @@ def pypi_url(package: str, period: str = "dm") -> str:
 
 
 def infer_link_key(url: str, name_hint: str | None = None) -> str | None:
+    if is_huggingface_url(url):
+        return "hf"
+    if canonical_doi_url(url):
+        return "doi"
+    if is_googleblog_url(url):
+        return "blog"
+    if is_readthedocs_url(url):
+        return "docs"
     if isinstance(name_hint, str) and name_hint.strip():
         return name_hint.strip().casefold()
 
@@ -69,12 +80,13 @@ def infer_link_key(url: str, name_hint: str | None = None) -> str | None:
         candidates.append("git")
     if host == "doi.org":
         candidates.append("doi")
+    conference = CONFERENCE_IN_URL.search(unquote(url))
+    if conference:
+        candidates.append(conference.group().lower())
     if host in {"youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"}:
         candidates.append("yt")
     if host == "arxiv.org":
         candidates.append("arxiv")
-    if host == "huggingface.co":
-        candidates.append("hf")
     if host == "kaggle.com":
         candidates.append("kaggle")
     if host.endswith("medium.com"):
@@ -85,7 +97,7 @@ def infer_link_key(url: str, name_hint: str | None = None) -> str | None:
         candidates.append("discord")
     if host in {"hub.docker.com", "docker.com"}:
         candidates.append("docker")
-    if host.endswith("readthedocs.io") or host.startswith("docs."):
+    if host.startswith("docs."):
         candidates.append("docs")
     if host == "pytorch.org":
         candidates.append("pt")
@@ -110,7 +122,7 @@ def infer_link_key(url: str, name_hint: str | None = None) -> str | None:
     if path.endswith(".pdf"):
         candidates.append("pdf")
 
-    always_keep = {"doi", "git"}
+    always_keep = {"doi", "git", "icml", "iclr"}
     for key in candidates:
         if key in always_keep or key in BADGES:
             return key
@@ -137,7 +149,7 @@ def normalize_authors(project: dict) -> list[tuple[str, str | None]]:
 
 def get_link_tuples(project: dict) -> list[tuple[str | None, str]]:
     out: list[tuple[str | None, str]] = []
-    for link in project.get("links", []):
+    for link in normalize_project_links(project.get("links", [])):
         if isinstance(link, str):
             out.append((infer_link_key(link), link))
         elif isinstance(link, dict) and isinstance(link.get("url"), str):
@@ -162,6 +174,8 @@ def get_git_name_stars(git_link: tuple[str, int]) -> tuple[str, int]:
 
 def parse_link(link_tuple: tuple[str | None, str], height: int = 20) -> str:
     name, url = link_tuple
+    if name in {"icml", "iclr"}:
+        return f"[{name.upper()}]({url})"
     if name in BADGES:
         return f'[<img src="images/{name}.svg" alt="{name}" height={height}/>]({url})'
     label = name if isinstance(name, str) else url
@@ -201,8 +215,7 @@ def parse_links(links: list[tuple[str | None, str]]) -> str:
 
     line = ""
     if "doi" in dct:
-        line += doi_url(dct["doi"][0]) + " "
-        dct.pop("doi")
+        line += doi_url(dct.pop("doi")[0]) + " "
     if "git" in dct:
         line += git_url(dct["git"][0]) + " "
         if len(dct["git"]) == 1:
@@ -259,16 +272,13 @@ def generate_cloud() -> None:
                 return path
         return None
 
-    with urlopen("https://img.icons8.com/color/1600/google-colab.png") as resp:
-        image = asarray(bytearray(resp.read()), dtype="uint8")
-    _, bw_img = threshold(imdecode(image, IMREAD_GRAYSCALE), 127, 255, THRESH_BINARY)
-    mask = bw_img[any(bw_img, axis=1)]
-    mask = mask[:, any(mask, axis=0)]
+    # Black pixels in the Colab logo are available for word placement.
+    with Image.open(Path(__file__).parent / "images" / "colab-mask.png") as image:
+        mask = asarray(image.convert("L"))
     text = " ".join(" ".join([str(p.get("name") or ""), str(p.get("description") or "")]) for p in load_all_entries())
-    wc = WordCloud(mask=~mask, collocation_threshold=10, background_color="#0d1117", colormap="plasma", font_path=get_font_path())
+    wc = WordCloud(mask=mask, collocation_threshold=10, background_color="#0d1117", colormap="plasma", font_path=get_font_path())
     wc.generate(text)
-    with open("images/cloud.svg", "w", encoding="utf-8") as f:
-        f.write(wc.to_svg())
+    atomic_write_text("images/cloud.svg", wc.to_svg())
 
 
 def get_top_papers(top_k: int) -> str:
@@ -343,6 +353,8 @@ def get_pypi_downloads(engine: str = "pypistats") -> list[tuple[str, int, int]]:
         return []
 
     if engine == "bigquery":
+        from google.cloud import bigquery
+
         def get_query(date_filtering: str) -> str:
             return f"""
             SELECT
@@ -436,7 +448,7 @@ def generate_markdown(years: int = Y):
     top_authors, num_visible_authors = get_top_authors(TOP_K)
     packages = get_pypi_downloads()
     to_write = [
-        "[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/amrzv/awesome-colab-notebooks)](https://hits.seeyoufarm.com)",
+        "[![Hits](https://hits.sh/github.com/amrzv/awesome-colab-notebooks.svg)](https://hits.sh/github.com/amrzv/awesome-colab-notebooks/)",
         "![awesome-colab-notebooks](https://count.getloli.com/get/@awesome-colab-notebooks?theme=rule34)\n",
         "[![Word Cloud](images/cloud.svg)](images/cloud.svg)",
         "\nThe page might not be rendered properly. Please open [README.md](https://github.com/amrzv/awesome-colab-notebooks/blob/main/README.md) file directly",
@@ -451,9 +463,10 @@ def generate_markdown(years: int = Y):
         "<details>\n<summary>PROJECTS</summary>\n",
         *generate_table(recent_projects, num_visible_authors),
         "\n</details>\n",
+        "## [README2.md](README2.md)",
         "# Best of the best",
         get_best_of_the_best(top_authors, packages, TOP_K),
-        "\n[![Stargazers over time](https://starchart.cc/amrzv/awesome-colab-notebooks.svg?variant=adaptive)](https://starchart.cc/amrzv/awesome-colab-notebooks)",
+        "\n[![GitHub stars over time](https://api.star-history.com/chart?repos=amrzv/awesome-colab-notebooks&type=date)](https://www.star-history.com/?repos=amrzv%2Fawesome-colab-notebooks&type=date)",
         "\n(generated by [generate_markdown.py](generate_markdown.py) based on [data/data.json](data/data.json) and [data/courses.json](data/courses.json))",
     ]
     atomic_write_text("README.md", "\n".join(to_write))
